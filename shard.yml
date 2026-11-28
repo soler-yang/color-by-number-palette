@@ -1,0 +1,7 @@
+name: color_by_number_palette
+version: 0.1.0
+authors:
+  - Rocky Yang <contact@playcolorbynumber.com>
+description: Zero-dependency OKLab color quantization and luminance helpers for Play Color by Number (https://playcolorbynumber.com/).
+crystal: ">= 1.0.0"
+license: MIT
